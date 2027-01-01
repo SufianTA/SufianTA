@@ -14,6 +14,10 @@ I built [PowerGrid Validation](https://github.com/SufianTA/powergrid-validation)
 
 I keep [measurement notes](https://github.com/SufianTA/measurement-notes) on smaller surprises, including how a two-hour interval turned into 7.2 milliseconds and why the order of two NumPy calls mattered.
 
+### Is −0.005° close enough to zero?
+
+With a tolerance of 0.01°, I’d give it full credit. [An MITx grader](https://github.com/mitodl/mitx-grading-library/pull/377) put the answer 359.995° away. I keep [the failing example and the proposed fix](https://github.com/SufianTA/regression-runs#public-examples) side by side so you can check the difference.
+
 ### Selected contributions
 
 - **[PowerMCP](https://github.com/Power-Agent/PowerMCP/pull/182)** — After two lines go out of service, how close is a third to its rating? My change reports the power at both ends and uses the larger reading to calculate the remaining margin.
