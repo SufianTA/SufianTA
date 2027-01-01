@@ -1,4 +1,4 @@
-# Sufian Aldogom
+# Sufian
 
 I work on AI infrastructure at Google Cloud. I'm a research affiliate at [MIT CSAIL](https://www.csail.mit.edu/person/sufian-aldogom) and teach at [Stanford Continuing Studies](https://profiles.stanford.edu/sufian-aldogom) and MIT Beaver Works.
 
