@@ -12,6 +12,8 @@ I built [PowerGrid Validation](https://github.com/SufianTA/powergrid-validation)
 
 [Run the example with standard Python](https://github.com/SufianTA/powergrid-validation#find-a-planted-reporting-error-in-under-a-minute) · [Try the IEEE 300-bus case](https://github.com/SufianTA/powergrid-validation#reproduce-the-ieee-300-bus-comparison)
 
+I keep [measurement notes](https://github.com/SufianTA/measurement-notes) on smaller surprises, including how a two-hour interval turned into 7.2 milliseconds and why the order of two NumPy calls mattered.
+
 ### Selected contributions
 
 - **[PowerMCP](https://github.com/Power-Agent/PowerMCP/pull/182)** — After two lines go out of service, how close is a third to its rating? My change reports the power at both ends and uses the larger reading to calculate the remaining margin.
